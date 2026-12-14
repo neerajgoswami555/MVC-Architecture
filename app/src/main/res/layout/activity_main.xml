@@ -20,7 +20,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Increment value"
-        android:textSize="20dp"
+        android:textSize="22sp"
         />
 
     <Button
@@ -28,7 +28,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="decrement value"
-        android:textSize="20dp"
+        android:textSize="22sp"
         />
 
 
